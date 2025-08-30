@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stasiun Meteorologi Kelas III Enarotali - Paniai</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Stasiun Meteorologi Kelas III Enarotali - Paniai</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="cuaca.html">Prakiraan Cuaca</a></li>
+        <li><a href="#berita">Berita</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Selamat Datang di Website Resmi</h2>
+    <p>Melayani Informasi Meteorologi, Klimatologi, dan Geofisika untuk Papua Tengah</p>
+  </section>
+
+  <section class="info-cuaca">
+    <h2>Info Cuaca Terkini</h2>
+    <iframe src="https://www.bmkg.go.id/cuaca/prakiraan-cuaca.bmkg"
+            width="100%" height="300" frameborder="0"></iframe>
+  </section>
+
+  <section class="tabel-cuaca">
+    <h2>Prakiraan Cuaca Kabupaten Paniai</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Hari</th>
+          <th>Prakiraan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Hari ini</td>
+          <td id="cuaca-hari-ini">Loading...</td>
+        </tr>
+        <tr>
+          <td>Besok</td>
+          <td id="cuaca-besok">Loading...</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="berita">
+    <h2>Berita & Informasi</h2>
+    <p>Update informasi kegiatan Stasiun Meteorologi Enarotali akan ditampilkan di sini.</p>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak Kami</h2>
+    <p>📍 Lokasi: Stasiun Meteorologi Kelas III Enarotali - Paniai</p>
+    <p>📞 Telp/WA: +62 812-4790-6937</p>
+    <p>📷 Instagram: <a href="https://instagram.com/stametenarotali/" target="_blank">@stametenarotali</a></p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63736.528!2d136.326!3d-3.933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM8KwNTUnNTguMCJTIDEzNsKwMTknMzMuMCJF!5e0!3m2!1sen!2sid!4v1690000000000"
+            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <footer>
+    <p>© 2025 Stasiun Meteorologi Kelas III Enarotali - Paniai | BMKG</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
